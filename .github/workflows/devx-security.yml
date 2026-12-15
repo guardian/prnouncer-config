@@ -22,7 +22,6 @@ jobs:
             .github
             amiable
             aws-account-setup
-            fsbp-tools
             cq-source-github-languages
             cq-source-image-packages
             janus-app
@@ -31,7 +30,6 @@ jobs:
             security-platform
             security-recommendations
             service-catalogue
-            ssm-scala
             waf
           )
 
